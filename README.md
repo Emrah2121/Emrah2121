@@ -20,17 +20,6 @@
 - I also build the front ends on top: Next.js, React and Tailwind CSS.
 - My own product is **[Vision Chat](https://visionchat.online)**, an AI assistant that answers a shop's Instagram, WhatsApp and website messages.
 
-### Projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Vision Chat](https://visionchat.online) | AI assistant for Instagram, WhatsApp and website messages | Node.js, TypeScript, PostgreSQL, Redis, React |
-| [Avon Partner](https://avonpartner.az) | Online store for Avon partners: catalog, campaigns, orders, payments | Laravel, MySQL |
-| [Avon Retail CRM](https://retail.avon.net.az) | Wholesale sales CRM with order flow and reports | Laravel, Redis |
-| [DTX Hospital](https://dtxhospital.gov.az) | Official multilingual site of a state hospital | Laravel |
-| [Kendimiz](https://kendimiz.az) | Online store for local farm products | Laravel |
-| [AFN Rent a Car](https://afnrentacar.az) | Car and bus rental site in AZ, RU and EN | Laravel |
-
 ### Tech stack
 
 <p>
